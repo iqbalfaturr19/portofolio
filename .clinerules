@@ -1,0 +1,7 @@
+# Project Rules & Guardrails
+
+- Ini adalah website portofolio static (HTML, CSS, JS) untuk GitHub Pages.
+- Pertahankan desain editorial, layout grid, font, dan skema warna yang sudah ada; jangan ubah struktur visual kecuali diminta secara eksplisit.
+- JANGAN PERNAH menjalankan `git push` atau perintah deployment secara otomatis tanpa persetujuan eksplisit dari saya.
+- Setelah selesai mengedit file, cukup tampilkan ringkasan perubahan yang dilakukan agar saya bisa review lokal terlebih dahulu.
+- Gunakan built-in file tools (`read_file`, `list_files`, `search_files`) untuk membaca kode; JANGAN jalankan perintah terminal seperti `dir`, `ls`, atau `tree` hanya untuk melihat daftar file.
