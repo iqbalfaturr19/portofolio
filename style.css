@@ -735,12 +735,23 @@ footer {
   transform: scale(1.08);
 }
 
-.floating-nav-item.active {
-  background: var(--ink);
-  color: #FFFFFF;
+/* --- Floating Vertical Pill Navigation Active State Fix --- */
+.floating-nav-item.active,
+.floating-nav a.active {
+  background: #14364d !important;
+  color: #ffffff !important;
   box-shadow: 0 6px 20px rgba(24, 61, 84, 0.35);
   transform: scale(1.05);
 }
+
+.floating-nav-item.active .floating-nav-icon,
+.floating-nav-item.active svg,
+.floating-nav a.active .floating-nav-icon,
+.floating-nav a.active svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
 
 .floating-nav-icon {
   display: block;

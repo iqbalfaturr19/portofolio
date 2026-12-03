@@ -1,50 +1,67 @@
-// Year setup
-document.querySelector("#year").textContent = new Date().getFullYear();
-
 // Scroll-Spy and Active Link Handling for Floating Pill Navigation
 document.addEventListener('DOMContentLoaded', () => {
-  const navItems = document.querySelectorAll('.floating-nav-item');
+  const navItems = document.querySelectorAll('.floating-nav-item, .floating-nav a');
   const targets = Array.from(navItems)
-    .map(nav => document.querySelector(nav.getAttribute('href')))
+    .map(nav => {
+      const href = nav.getAttribute('href');
+      if (!href || !href.startsWith('#')) return null;
+      return document.querySelector(href);
+    })
     .filter(Boolean);
 
   function setActive(id) {
     navItems.forEach(nav => {
-      nav.classList.toggle('active', nav.getAttribute('href') === '#' + id);
+      const href = nav.getAttribute('href');
+      const isActive = href === '#' + id;
+      nav.classList.toggle('active', isActive);
+      if (isActive) {
+        nav.setAttribute('aria-current', 'page');
+      } else {
+        nav.removeAttribute('aria-current');
+      }
     });
   }
 
   function updateScrollSpy() {
-    const scrollY = window.scrollY;
+    const scrollY = window.scrollY || window.pageYOffset;
     const docHeight = Math.max(
       document.body.scrollHeight,
       document.documentElement.scrollHeight
     );
+    const winHeight = window.innerHeight;
 
-    // Jika sudah mendekati dasar halaman, paksa aktifkan item terakhir (#contact)
-    if (window.innerHeight + scrollY >= docHeight - 60 && targets.length) {
+    // Jika sudah mendekati dasar halaman (atau scrollY + winHeight >= docHeight - 40),
+    // otomatis aktifkan ikon terakhir (Get in Touch / #contact).
+    if (winHeight + scrollY >= docHeight - 40 && targets.length) {
       setActive(targets[targets.length - 1].id);
       return;
     }
 
-    // Cek posisi section berdasarkan garis 40% dari atas viewport
-    const triggerPoint = scrollY + window.innerHeight * 0.4;
+    // Gunakan getBoundingClientRect().top untuk mencari section yang aktif
     let currentId = targets[0]?.id;
+    const threshold = winHeight * 0.35;
 
     for (const el of targets) {
-      const top = el.getBoundingClientRect().top + scrollY;
-      if (triggerPoint >= top) {
+      const rect = el.getBoundingClientRect();
+      // Jika bagian atas section berada di atas threshold viewport
+      if (rect.top <= threshold) {
         currentId = el.id;
       }
     }
 
-    if (currentId) setActive(currentId);
+    if (currentId) {
+      setActive(currentId);
+    }
   }
 
   window.addEventListener('scroll', updateScrollSpy, { passive: true });
   window.addEventListener('resize', updateScrollSpy, { passive: true });
+  
+  // Langsung jalankan pengecekan sekali saat halaman selesai dimuat
   updateScrollSpy();
+  setTimeout(updateScrollSpy, 50);
 });
+
 
 
 // Contact Modal Functionality
