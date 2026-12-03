@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="Muhammad Iqbal Faturrahman — Web Developer. Selected projects, experience, and expertise in PHP, React, and PostgreSQL."
+      content="Muhammad Iqbal Faturrahman — Full-Stack Software Engineer. Selected projects, experience, and expertise in Python, PostgreSQL, and React."
     />
     <meta name="theme-color" content="#183d54" />
-    <title>Muhammad Iqbal — Web Developer</title>
+    <title>Muhammad Iqbal — Full-Stack Software Engineer</title>
     <link rel="stylesheet" href="style.css" />
     <link
       rel="icon"
@@ -17,18 +17,30 @@
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="header">
-      <a class="brand" href="#home" aria-label="Iqbal home"
-        >iqbal<span>.</span></a
-      ><button class="menu" aria-expanded="false" aria-controls="navigation">
-        Menu <span>☰</span>
-      </button>
-      <nav id="navigation" aria-label="Main navigation">
-        <a href="#work">Work</a><a href="#about">About</a
-        ><a href="#experience">Experience</a
-        ><a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
-      </nav>
-    </header>
+
+    <nav class="floating-nav" aria-label="Section navigation">
+      <a href="#about" class="floating-nav-item" data-section="about">
+        <svg class="floating-nav-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        <span class="floating-tooltip">About</span>
+      </a>
+      <a href="#experience" class="floating-nav-item" data-section="experience">
+        <svg class="floating-nav-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+        <span class="floating-tooltip">Experience</span>
+      </a>
+      <a href="#work" class="floating-nav-item" data-section="work">
+        <svg class="floating-nav-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+        <span class="floating-tooltip">Work</span>
+      </a>
+      <a href="#skills" class="floating-nav-item" data-section="skills">
+        <svg class="floating-nav-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        <span class="floating-tooltip">Skills</span>
+      </a>
+      <a href="#contact" class="floating-nav-item" data-section="contact">
+        <svg class="floating-nav-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        <span class="floating-tooltip">Contact</span>
+      </a>
+    </nav>
+
     <main id="main">
       <section id="home" class="hero">
         <div class="hero-layout">
@@ -85,10 +97,90 @@
           ><a href="#work">SCROLL TO EXPLORE ↓</a>
         </div>
       </section>
+      <section id="about" class="about">
+        <div>
+          <div class="eyebrow">01 — ABOUT ME</div>
+          <h2>Practical thinking.<br />Dependable execution.</h2>
+        </div>
+        <div>
+          <p class="large">
+            I'm a Full-Stack Software Engineer who started out building web applications with Laravel and later expanded into Python, PostgreSQL, and React to tackle more complex, data-heavy enterprise systems.
+          </p>
+          <p>
+            My approach to engineering is practical and detail-oriented. Whether I'm untangling intricate business logic, optimizing database queries, or building clean user interfaces, I care deeply about writing maintainable code that stays reliable in production.
+          </p>
+          <p>
+            In day-to-day delivery, I work closely with Git merge request workflows and server-side updates to ship features safely, verify data accuracy, and keep production environments running smoothly.
+          </p>
+          <a
+            class="text-link"
+            href="https://www.linkedin.com/in/muhammad-iqbal-faturrahman-b96747186/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >More about me on LinkedIn ↗</a
+          >
+        </div>
+      </section>
+      <section id="experience">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 — EXPERIENCE</div>
+            <h2>Where I've contributed.</h2>
+          </div>
+        </div>
+        <div class="experience-row">
+          <span class="mono">MAR 2025 — PRESENT</span>
+          <div>
+            <h3>Full-Stack Software Engineer</h3>
+            <h4>PT Ihsan Solusi Informatika</h4>
+            <p>
+              Developing enterprise financial and fund management systems using Python, PostgreSQL (PL/pgSQL), and React — including credit risk modeling, end-to-end refund disbursement workflows from request submission to bank settlement tracking, and benefit distribution simulations. Investigating data discrepancies and maintaining production features.
+            </p>
+          </div>
+          <span class="role-tag">Financial systems</span>
+        </div>
+        <div class="experience-row">
+          <span class="mono">JUL 2021 — OCT 2024</span>
+          <div>
+            <h3>Web Developer</h3>
+            <h4>PT Mega Harapan Mulia</h4>
+            <p>
+              Developed and maintained full-stack features and cross-platform REST APIs across Kelas.com and Kelas.work — including Midtrans payment gateway integration, structured learning path modules, user-generated content (UGC) workflows with creator fee-sharing logic, and internal back-office dashboards for platform operations and monitoring.
+            </p>
+          </div>
+          <span class="role-tag">Education technology</span>
+        </div>
+        <div class="experience-row">
+          <span class="mono">AUG 2019 — JUL 2021</span>
+          <div>
+            <h3>Web Developer</h3>
+            <h4>PT FAN Integrasi Teknologi</h4>
+            <p>
+              Built and maintained web applications and enterprise asset management systems (such as JSEECA) using PHP, Laravel, JavaScript, and relational databases.
+            </p>
+          </div>
+          <span class="role-tag">Web applications</span>
+        </div>
+        <div class="education">
+          <div class="eyebrow">EDUCATION</div>
+          <div class="education-grid">
+            <div class="education-item">
+              <span class="mono">2026 — PRESENT</span>
+              <strong>Universitas Terbuka</strong>
+              <span>Bachelor of Information Systems</span>
+            </div>
+            <div class="education-item">
+              <span class="mono">2016 — 2019</span>
+              <strong>SMK Wikrama Bogor</strong>
+              <span>Software Engineering</span>
+            </div>
+          </div>
+        </div>
+      </section>
       <section id="work">
         <div class="section-head">
           <div>
-            <div class="eyebrow">01 — SELECTED WORK</div>
+            <div class="eyebrow">03 — SELECTED WORK</div>
             <h2>Projects with purpose.</h2>
           </div>
           <p>A selection of platforms I've<br />helped develop and maintain.</p>
@@ -190,113 +282,28 @@
           <span class="private-label">Project details are private</span>
         </article>
       </section>
-      <section id="about" class="about">
-        <div>
-          <div class="eyebrow">02 — ABOUT ME</div>
-          <h2>Practical thinking.<br />Dependable execution.</h2>
-        </div>
-        <div>
-          <p class="large">
-            I enjoy turning complex requirements into applications that are
-            clear to use and straightforward to maintain.
-          </p>
-          <p>
-            My background spans PHP and Python development, interactive web interfaces, REST APIs, and relational databases. 
-            I've worked across education platforms and internal financial systems, collaborating on features, 
-            investigating data issues, and improving existing applications.
-          </p>
-          <p>
-            I also work with Docker-based environments, manual deployments, and
-            GitLab CI/CD pipelines to support application delivery.
-          </p>
-          <a
-            class="text-link"
-            href="https://www.linkedin.com/in/muhammad-iqbal-faturrahman-b96747186/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >More about me on LinkedIn ↗</a
-          >
-        </div>
-      </section>
-      <section id="experience">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">03 — EXPERIENCE</div>
-            <h2>Where I've contributed.</h2>
-          </div>
-        </div>
-        <div class="experience-row">
-          <span class="mono">MAR 2025 — PRESENT</span>
-          <div>
-            <h3>Fullstack Engineer</h3>
-            <h4>PT Ihsan Solusi Informatika</h4>
-            <p>
-              Developing internal financial and operational applications,
-              reporting dashboards, APIs, and PostgreSQL queries. Investigating
-              data issues and maintaining application features.
-            </p>
-          </div>
-          <span class="role-tag">Financial systems</span>
-        </div>
-        <div class="experience-row">
-          <span class="mono">JUL 2021 — OCT 2024</span>
-          <div>
-            <h3>Web Developer</h3>
-            <h4>PT Mega Harapan Mulia</h4>
-            <p>
-              Responsible for development and maintenance of Kelas.com and
-              Kelas.work, supporting the platforms' evolving learning
-              experiences.
-            </p>
-          </div>
-          <span class="role-tag">Education technology</span>
-        </div>
-        <div class="experience-row">
-          <span class="mono">AUG 2019 — JUL 2021</span>
-          <div>
-            <h3>Web Developer</h3>
-            <h4>PT FAN Integrasi Teknologi</h4>
-            <p>
-              Web application development using PHP, JavaScript, and relational
-              databases.
-            </p>
-          </div>
-          <span class="role-tag">Web applications</span>
-        </div>
-        <div class="education">
-          <span class="mono">EDUCATION</span>
-          <p>
-            <strong>Universitas Terbuka</strong> · Bachelor of Information
-            Systems · 2026 - Present<br /><strong>SMK Wikrama Bogor</strong> ·
-            Software Engineering · 2016 - 2019
-          </p>
-        </div>
-      </section>
       <section id="skills">
         <div class="section-head">
           <div>
-            <div class="eyebrow">04 — TOOLKIT</div>
+            <div class="eyebrow">04 — TECHNICAL SKILLS</div>
             <h2>The tools behind the work.</h2>
           </div>
         </div>
-        <div class="skills">
-          <div>
-            <span class="mono">01 / BACKEND</span>
-            <h3>Behind the scenes.</h3>
-            <p>PHP · Laravel · CodeIgniter<br />Python · REST APIs</p>
-          </div>
-          <div>
-            <span class="mono">02 / FRONTEND</span>
-            <h3>On the screen.</h3>
-            <p>JavaScript · React · jQuery<br />AJAX · CSS · Bootstrap</p>
-          </div>
-          <div>
-            <span class="mono">03 / DATA & TOOLS</span>
-            <h3>Under the hood.</h3>
-            <p>
-              PostgreSQL · MySQL · Git<br />GitHub · GitLab · Docker · CI/CD
-            </p>
-          </div>
+        <div class="skill-pills">
+          <span>Python</span>
+          <span>PHP</span>
+          <span>Laravel</span>
+          <span>CodeIgniter</span>
+          <span>React</span>
+          <span>Bootstrap</span>
+          <span>RESTful APIs</span>
+          <span>PostgreSQL (PL/pgSQL)</span>
+          <span>MySQL</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>GitLab</span>
+          <span>Docker</span>
+          <span>Midtrans API</span>
         </div>
       </section>
       <section id="contact" class="contact">
@@ -336,4 +343,50 @@
     </footer>
     <script src="script.js"></script>
   </body>
+  <script>
+      // Scroll spy logic for floating nav
+      document.addEventListener('DOMContentLoaded', () => {
+        const navItems = document.querySelectorAll('.floating-nav-item');
+        const targets = Array.from(navItems)
+          .map(nav => document.querySelector(nav.getAttribute('href')))
+          .filter(Boolean);
+
+        function setActive(id) {
+          navItems.forEach(nav => {
+            nav.classList.toggle('active', nav.getAttribute('href') === '#' + id);
+          });
+        }
+
+        function updateScrollSpy() {
+          const scrollY = window.scrollY;
+          const docHeight = Math.max(
+            document.body.scrollHeight,
+            document.documentElement.scrollHeight
+          );
+
+          // Jika sudah mendekati dasar halaman, paksa aktifkan item terakhir (#contact)
+          if (window.innerHeight + scrollY >= docHeight - 60 && targets.length) {
+            setActive(targets[targets.length - 1].id);
+            return;
+          }
+
+          // Cek posisi section berdasarkan garis 40% dari atas viewport
+          const triggerPoint = scrollY + window.innerHeight * 0.4;
+          let currentId = targets[0]?.id;
+
+          for (const el of targets) {
+            const top = el.getBoundingClientRect().top + scrollY;
+            if (triggerPoint >= top) {
+              currentId = el.id;
+            }
+          }
+
+          if (currentId) setActive(currentId);
+        }
+
+        window.addEventListener('scroll', updateScrollSpy, { passive: true });
+        window.addEventListener('resize', updateScrollSpy, { passive: true });
+        updateScrollSpy();
+      });
+    </script>
 </html>
